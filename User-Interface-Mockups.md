@@ -1,5 +1,5 @@
 ***
-# **Story Board Screen Descriptions** [FIGMA DESIGN LINK](https://www.figma.com/design/1a8jgRHSF1GzTT8jynDP9Q/Lottery-APP---Spotly--?node-id=0-1&t=X2OajMLM7my3xYFZ-1)
+# **Story Board Screen Descriptions** 
 ***
 <img width="1285" height="721" alt="Screenshot 2026-02-24 at 8 42 57 AM" src="https://github.com/user-attachments/assets/c306e5ee-9d56-4db6-a771-45c4df81d091" />
 <img width="1324" height="740" alt="Screenshot 2026-02-24 at 8 44 39 AM" src="https://github.com/user-attachments/assets/dbc3dc86-db21-4734-978f-6b7667c97c85" />
