@@ -8,6 +8,8 @@
   - Pulling urgent updates
   - Avoiding unfinished commits
 
+- Useful links: https://youtu.be/lH3ZkwbVp5E
+
 ---
 
 ## 📌 Phase 3 – Implementation
