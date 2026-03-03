@@ -59,5 +59,4 @@ For each feature:
 ## ⏳ To Do Deadlines
 
 ### By Wednesday:
-- Implement user stories.
-- Complete **at least 2 features**.
+- Complete **at least 2 makeshift features**.
