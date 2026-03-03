@@ -11,14 +11,14 @@
 # ​Documentation: Consistent commenting and documentation are mandatory for marks.
 ​# Project Hygiene: The Project Board and Wiki must be updated consistently to show clear progress.
 ​# Feedback & Demo Process
-​Action Items: Any feedback provided in Canvas for Part 2 must be addressed in this phase.
-​Part 3 Demo: This is a functional check. Each individual user story will be verified to ensure it works as described.
-​UI Mockups: While consistency is preferred, you are allowed to deviate from original mockups if improvements are necessary.
-​Part 4 Demo: This will be a more formal, complex presentation of the entire application.
-​The Wildcard Factor
+# ​Action Items: Any feedback provided in Canvas for Part 2 must be addressed in this phase.
+# ​Part 3 Demo: This is a functional check. Each individual user story will be verified to ensure it works as described.
+# ​UI Mockups: While consistency is preferred, you are allowed to deviate from original mockups if improvements are necessary.
+​# Part 4 Demo: This will be a more formal, complex presentation of the entire application.
+​# The Wildcard Factor
 ​Definition: A bonus mark is available for a "wildcard" feature—a significant, relevant addition to the project.
 ​Proposed Idea: An AI-generated poster creator for events. This has been pre-approved as an acceptable feature, provided it is fully implemented within the project.
-​Development & Branching Strategy
+​# Development & Branching Strategy
 ​Project Initialization: One team member should set up the base project structure before others begin contributing.
 ​Branching: * Use descriptive names for branches (e.g., feature/user-story-ID).
 ​Work closely on shared branches to maintain communication.
