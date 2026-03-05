@@ -1,2 +1,2 @@
-## ⏳ To Do Deadlines
+## ⏳ To Do
 - **Update User Stories**.
