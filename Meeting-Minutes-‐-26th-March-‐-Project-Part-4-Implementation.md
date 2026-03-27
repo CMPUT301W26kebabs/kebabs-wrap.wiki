@@ -1,5 +1,3 @@
-# Meeting Minutes
-
 ## UI & GitHub
 - Added all UI assignments to GitHub
 - Admin panel updated
