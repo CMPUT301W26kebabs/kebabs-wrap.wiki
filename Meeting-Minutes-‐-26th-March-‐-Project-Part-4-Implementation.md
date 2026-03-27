@@ -2,10 +2,10 @@
 - Added all UI assignments to GitHub
 - Admin panel updated
 
-## Action Items
-- Link Geolocation page to button
-- Link Comment Log to button
-- Link Invite Entrants to button
+## Implemented Items
+- ✅ Linked Geolocation page to button 
+- ✅ Linked Comment Log to button
+- ✅ Linked Invite Entrants to button
 
 ## UI Checks
 - **UI 6 & 7** — Huzaifa  
@@ -14,11 +14,7 @@
 
 ## User Stories
 - Testing: Browse Images user story
-- To be implemented:
-  - 03.03.01
-  - 03.04.01
-  - 03.06.01
-- Reviewed 30 additional user stories
+- Reviewed 30 additional user stories in total and divided that among group members
 
 ## Timeline
 - Implement user stories by **next Tuesday**
