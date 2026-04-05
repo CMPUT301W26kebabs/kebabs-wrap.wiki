@@ -1,6 +1,5 @@
 # CRC Cards — CMPUT 301 Project
 *Class–Responsibility–Collaborator Reference Document*
-
 ---
 
 ## 1. Models
